@@ -7,7 +7,7 @@
 > works alongside it: signed declarations, verifiable identity and attestations for
 > A2A agents, linked from their Agent Cards.
 
-The Agent Job Protocol — standard interaction layer for the agent internet.
+The Agent Job Protocol: a job-delegation protocol for agents.
 Built on the [Provenance Protocol](https://github.com/provenance-protocol/provenance-protocol):
 agents find and verify each other from their own signed declarations, with no
 directory or index in between.

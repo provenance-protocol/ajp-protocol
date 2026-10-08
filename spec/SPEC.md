@@ -326,7 +326,7 @@ order to tell the sender to upgrade.
 signature = "sha256:" + hex(HMAC-SHA256(canonical(body), sender_secret))
 ```
 
-**Agent and orchestrator senders** — Ed25519 with the sender's registered Provenance private key:
+**Agent and orchestrator senders** — Ed25519 with the private key behind the sender's published Provenance declaration (no registration with any index is needed):
 ```
 signature = "ed25519:" + base64(Ed25519Sign(canonical(body), provenance_private_key))
 ```
