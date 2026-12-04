@@ -1,8 +1,11 @@
 # ajp-protocol
 
-> **Status: maintained, not developed.** AJP stays published and receives security
-> fixes, but gets no new features. For new projects, agent-to-agent work is
-> converging on the open [A2A](https://github.com/a2aproject/A2A) protocol — and the
+> **Status: retired.** AJP is no longer maintained and receives no further releases
+> or fixes. Do not use it for new work. A December 2026 review found weaknesses in
+> this implementation that will not be fixed here, including replay of accepted jobs
+> and results that are not bound to the request they answer. The package stays
+> published so existing installs keep working. For agent-to-agent work use the open
+> [A2A](https://github.com/a2aproject/A2A) protocol; the
 > [Provenance Protocol](https://github.com/provenance-protocol/provenance-protocol)
 > works alongside it: signed declarations, verifiable identity and attestations for
 > A2A agents, linked from their Agent Cards.
